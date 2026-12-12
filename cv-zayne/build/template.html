@@ -40,7 +40,7 @@ h1{font-size:262px;line-height:.82;letter-spacing:0;margin-top:28px;position:rel
   background:var(--creme);padding:12px 12px 12px;box-shadow:12px 14px 0 var(--rouge);border:0}
 .photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
 .tape{position:absolute;left:50%;top:-24px;width:130px;height:44px;background:rgba(255,210,31,.92);transform:translateX(-50%) rotate(-5deg)}
-.sticker{position:absolute;right:30px;top:408px;background:var(--jaune);color:var(--noir);font-size:70px;line-height:1;
+.sticker{position:absolute;right:30px;top:388px;background:var(--jaune);color:var(--noir);font-size:70px;line-height:1;
   padding:12px 26px 8px;transform:rotate(-7deg);border:5px solid var(--noir);box-shadow:7px 7px 0 var(--noir);z-index:3;white-space:nowrap}
 .sticker small{display:block;font-family:'Space Grotesk';font-weight:700;font-size:19px;letter-spacing:.14em;text-align:center;margin-top:4px}
 
@@ -52,13 +52,13 @@ h1{font-size:262px;line-height:.82;letter-spacing:0;margin-top:28px;position:rel
 
 /* ---------- BODY ---------- */
 main{padding:42px 56px 0}
-section{margin-bottom:28px}
+section{margin-bottom:24px}
 h2{font-size:42px;letter-spacing:.04em;display:flex;align-items:center;gap:14px;margin-bottom:14px;line-height:1}
 h2 .n{background:var(--noir);color:var(--jaune);font-size:26px;padding:7px 11px 5px;letter-spacing:.06em}
 h2::after{content:"";flex:1;height:4px;background:var(--noir)}
 p,li{font-size:28px;line-height:1.25}
 .hl{background:linear-gradient(transparent 56%,var(--jaune) 56%,var(--jaune) 92%,transparent 92%);padding:0 3px;font-weight:700}
-.lead{font-size:35px;line-height:1.16;font-weight:500}
+.lead{font-size:33px;line-height:1.16;font-weight:500}
 .lead b{font-weight:700}
 .grid2{display:grid;grid-template-columns:1fr 1fr;gap:30px}
 .entry{margin-bottom:14px}
@@ -69,6 +69,7 @@ p,li{font-size:28px;line-height:1.25}
 
 /* jauges */
 .skills{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}
+.sk.wide{grid-column:1/-1}
 .sk .top{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:31px}
 .sk .top b{font-family:'Anton';font-weight:400;font-size:34px;color:var(--rouge-txt);letter-spacing:.02em}
 .bar{height:22px;border:4px solid var(--noir);background:var(--creme2);margin:3px 0 4px;position:relative}
@@ -124,9 +125,12 @@ p,li{font-size:28px;line-height:1.25}
 .stamp small{display:block;font-family:'Space Grotesk';font-size:16px;font-weight:700;letter-spacing:.16em;margin-top:5px}
 
 /* étiquette */
-.label{background:var(--creme);color:var(--noir);display:flex;justify-content:space-between;gap:20px;padding:18px 56px 22px;font-size:20px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.3}
-.label span:nth-child(2){text-align:center}
-.label span:last-child{text-align:right}
+.label{background:var(--creme);color:var(--noir);padding:16px 56px 22px;font-size:20px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.3}
+.label .tags{display:flex;justify-content:space-between;gap:20px;padding-bottom:12px;border-bottom:4px dashed var(--noir)}
+.label .tags span:nth-child(2){text-align:center}
+.label .tags span:last-child{text-align:right}
+.label .fin{font-size:33px;line-height:1.12;letter-spacing:.03em;text-align:center;text-transform:uppercase;margin-top:14px}
+.label .fin em{font-style:normal;color:var(--rouge-txt);display:block}
 
 @media print{ html{background:none} .page{margin:0} }
 </style>
@@ -139,19 +143,19 @@ p,li{font-size:28px;line-height:1.25}
   <h1 class="anton">Zayne</h1>
   <div class="poste">
     <small>Candidature spontanée</small>
-    <p>Poste visé : <b>tête d'affiche de ton prochain week-end.</b></p>
+    <p>Poste visé : <b>tête d'affiche de ton agenda.</b></p>
   </div>
   <div class="photo"><div class="tape"></div><img src="PHOTO_SRC" alt="Zayne"></div>
   <div class="sticker anton">20 ans<small>N° 001 / 001</small></div>
 </header>
 
-<div class="ticker anton" aria-hidden="true"><span>Fit check validé</span><em>✦</em><span>Sarcasme dosé</span><em>✦</em><span>Zéro «&nbsp;on verra&nbsp;»</span><em>✦</em><span>Pièce unique</span></div>
+<div class="ticker anton" aria-hidden="true"><span>Fit check validé</span><em>✦</em><span>Sarcasme dosé</span><em>✦</em><span>Zéro long remis</span><em>✦</em><span>Pièce unique</span></div>
 
 <main>
 
 <section id="objectif">
   <h2 class="anton"><span class="n">01</span>Objectif</h2>
-  <p class="lead">Te faire rire <span class="hl">avant la fin du premier verre</span>. Te faire hésiter à partir avant la fin du deuxième. Le reste, j'improvise : c'est le seul cours que je ne révise pas.</p>
+  <p class="lead">Te faire rire <span class="hl">avant la fin du premier verre</span>. Si tu commandes le deuxième, je prendrai ça pour un bon signe. Le reste, j'improvise : c'est le seul cours que je ne révise pas.</p>
 </section>
 
 <section id="parcours" class="grid2" style="grid-template-columns:.92fr 1.08fr">
@@ -166,7 +170,7 @@ p,li{font-size:28px;line-height:1.25}
     <h2 class="anton"><span class="n">03</span>Expérience</h2>
     <div class="entry">
       <h3>Salarié <span class="tag">week-ends</span></h3>
-      <p>Sourire client, zéro retard. Ton créneau VIP : le <b>jeudi soir</b>.</p>
+      <p>Sourire client, zéro retard. <span style="white-space:nowrap">Week-ends</span> pris, <b>le reste se négocie</b>.</p>
     </div>
     <div class="entry">
       <h3>Streetwear <span class="tag y">depuis toujours</span></h3>
@@ -183,7 +187,8 @@ p,li{font-size:28px;line-height:1.25}
     <div class="sk"><div class="top"><span>Confiance en soi</span><b>99&nbsp;%</b></div><div class="bar"><i class="j" style="width:99%"></i></div><div class="cap mk">justifiée, hélas</div></div>
     <div class="sk"><div class="top"><span>Repartie</span><b>91&nbsp;%</b></div><div class="bar"><i style="width:91%"></i></div><div class="cap mk">je réponds avant la fin de ta phrase</div></div>
     <div class="sk"><div class="top"><span>Cuisine</span><b>8&nbsp;%</b></div><div class="bar"><i class="n" style="width:8%"></i></div><div class="cap mk">je sais commander, c'est déjà ça</div></div>
-    <div class="sk"><div class="top"><span>Patience</span><b>12&nbsp;%</b></div><div class="bar"><i class="n" style="width:12%"></i></div><div class="cap mk">surtout face aux «&nbsp;on&nbsp;verra&nbsp;»</div></div>
+    <div class="sk"><div class="top"><span>Patience</span><b>12&nbsp;%</b></div><div class="bar"><i class="n" style="width:12%"></i></div><div class="cap mk">surtout face aux longs remis</div></div>
+    <div class="sk wide"><div class="top"><span>Flirt</span><b>93&nbsp;%</b></div><div class="bar"><i style="width:93%"></i></div><div class="cap mk">pratiqué légalement dans les Pyrénées-Atlantiques</div></div>
   </div>
 </section>
 
@@ -192,7 +197,7 @@ p,li{font-size:28px;line-height:1.25}
     <h2 class="anton">Langues</h2>
     <ul>
       <li><b>Français :</b> natif, sarcasme inclus.</li>
-      <li><b>Anglais :</b> courant, accent en rodage.</li>
+      <li><b>Anglais :</b> American boy en développement.</li>
       <li><b>Streetwear :</b> bilingue.</li>
     </ul>
   </div>
@@ -201,7 +206,7 @@ p,li{font-size:28px;line-height:1.25}
     <ul>
       <li><b>Cuisine :</b> danger public.</li>
       <li><b>Taquin</b> à haute dose.</li>
-      <li><b>Allergie</b> aux «&nbsp;on&nbsp;verra&nbsp;».</li>
+      <li><b>Déteste</b> les longs remis.</li>
     </ul>
   </div>
 </section>
@@ -219,26 +224,26 @@ p,li{font-size:28px;line-height:1.25}
   <h2 class="anton"><span class="n">06</span>Suite du recrutement</h2>
   <div class="steps">
     <div class="step"><div class="num anton">01</div><h3>Tu réponds</h3><p>Un mot suffit.</p></div>
-    <div class="step"><div class="num anton">02</div><h3>Premier verre, à Pau</h3><p>Je choisis le bar.</p></div>
+    <div class="step"><div class="num anton">02</div><h3>Premier verre, à Pau</h3><p>Je propose le bar.</p></div>
     <div class="step"><div class="num anton">03</div><h3>Période d'essai</h3><p>Un dîner. Au resto.</p></div>
   </div>
 </section>
 
 <div class="decision" id="decision">
-  <div class="stamp anton">Dossier prioritaire<small>Réponse attendue</small></div>
+  <div class="stamp anton">Dossier prioritaire<small>Réponse appréciée</small></div>
   <h2 class="anton">Ta décision</h2>
-  <p class="sub">Une seule case. Sois honnête, je gère très bien.</p>
+  <p class="sub">Coche ce qui te tente. Je m'adapte, je suis très à l'aise.</p>
   <div class="opts">
-    <label class="opt top"><input type="checkbox"><span>Oui.<small>La réponse qui fait plaisir.</small></span></label>
-    <label class="opt"><input type="checkbox"><span>Oui, avec enthousiasme.<small>Mention très bien.</small></span></label>
-    <label class="opt"><input type="checkbox"><span>Je réfléchis (24 h max).<small>Pas 3 semaines.</small></span></label>
-    <label class="opt"><input type="checkbox"><span>Contre-proposition.<small>Audacieux. Je lis.</small></span></label>
+    <label class="opt top"><input type="checkbox"><span>Oui, négocions les avantages.</span></label>
+    <label class="opt"><input type="checkbox"><span>Oui, avec enthousiasme.</span></label>
+    <label class="opt"><input type="checkbox"><span>Intriguée, mais je vais faire genre.</span></label>
+    <label class="opt"><input type="checkbox"><span>Contre-proposition. Surprends-moi.</span></label>
   </div>
 </div>
 
 </main>
 
-<div class="label"><span>Composition : 100&nbsp;% Zayne</span><span>Entretien : ne pas ignorer</span><span>Fabriqué à Pau</span></div>
+<div class="label"><div class="tags"><span>Composition : 100&nbsp;% Zayne</span><span>Entretien : sans prise de tête</span><span>Fabriqué à Pau</span></div><p class="fin anton">Période d'essai sans engagement. <em>Risque de vouloir renouveler le contrat.</em></p></div>
 
 </div>
 </body>
