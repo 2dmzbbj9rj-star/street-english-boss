@@ -1,0 +1,6 @@
+# Contient la photo personnelle : ne jamais pousser
+cv-zayne/assets/
+cv-zayne/cv-zayne.html
+cv-zayne/cv-zayne.png
+cv-zayne/cv-zayne.pdf
+cv-zayne/build/node_modules/

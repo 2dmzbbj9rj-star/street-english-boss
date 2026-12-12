@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Zayne — Curriculum Vitae (édition limitée)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!--
+  CV de Zayne — fichier 100&nbsp;% autonome (polices et photo intégrées, fonctionne hors ligne).
+  Pour modifier : change les textes plus bas (balises <body>) ou les couleurs dans :root.
+  Les cases de la décision finale sont cliquables dans le navigateur.
+-->
+<style>
+/*FONTS*/
+</style>
+<style>
+:root{
+  --noir:#0E0E10; --creme:#F4ECDC; --creme2:#E9DFCB; --rouge:#E8232D; --rouge-txt:#C3121C; --jaune:#FFD21F;
+  --W:1080px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{background:#2a2a2d}
+body{font-family:'Space Grotesk',system-ui,sans-serif;color:var(--noir);-webkit-font-smoothing:antialiased}
+.page{width:var(--W);margin:0 auto;background:var(--creme);position:relative;overflow:hidden}
+.anton{font-family:'Anton',Impact,sans-serif;font-weight:400;text-transform:uppercase}
+.mk{font-family:'Permanent Marker','Comic Sans MS',cursive}
+
+/* ---------- HEADER ---------- */
+header{background:var(--noir);color:var(--creme);position:relative;padding:42px 56px 0;height:540px}
+header::before{content:"";position:absolute;right:-60px;top:-60px;width:520px;height:520px;
+  background:radial-gradient(circle,var(--jaune) 3.2px,transparent 3.6px) 0 0/22px 22px;opacity:.22;border-radius:50%}
+.eyebrow{display:flex;gap:18px;align-items:center;font-weight:700;font-size:26px;letter-spacing:.2em;color:var(--jaune);text-transform:uppercase;position:relative}
+.eyebrow i{width:9px;height:9px;background:var(--rouge);display:inline-block;transform:rotate(45deg)}
+h1{font-size:262px;line-height:.82;letter-spacing:0;margin-top:28px;position:relative;color:var(--creme)}
+.poste{position:absolute;left:56px;top:342px;width:590px}
+.poste small{display:block;font-size:24px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--creme2);opacity:.8;margin-bottom:10px}
+.poste p{font-size:40px;font-weight:700;line-height:1.08;border-left:10px solid var(--rouge);padding-left:22px}
+.poste p b{color:var(--jaune);font-weight:700}
+
+.photo{position:absolute;right:56px;top:74px;width:330px;height:440px;transform:rotate(4deg);
+  background:var(--creme);padding:12px 12px 12px;box-shadow:12px 14px 0 var(--rouge);border:0}
+.photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 40%}
+.tape{position:absolute;left:50%;top:-24px;width:130px;height:44px;background:rgba(255,210,31,.92);transform:translateX(-50%) rotate(-5deg)}
+.sticker{position:absolute;right:30px;top:408px;background:var(--jaune);color:var(--noir);font-size:70px;line-height:1;
+  padding:12px 26px 8px;transform:rotate(-7deg);border:5px solid var(--noir);box-shadow:7px 7px 0 var(--noir);z-index:3;white-space:nowrap}
+.sticker small{display:block;font-family:'Space Grotesk';font-weight:700;font-size:19px;letter-spacing:.14em;text-align:center;margin-top:4px}
+
+/* ---------- TICKER ---------- */
+.ticker{background:var(--rouge);color:var(--creme);transform:rotate(-1.4deg);margin:-12px -30px 0;padding:12px 0;white-space:nowrap;display:flex;justify-content:center;align-items:center;
+  border-top:5px solid var(--noir);border-bottom:5px solid var(--noir);position:relative;z-index:2}
+.ticker span{font-size:31px;letter-spacing:.05em;padding:0 14px}
+.ticker em{font-style:normal;color:var(--jaune)}
+
+/* ---------- BODY ---------- */
+main{padding:42px 56px 0}
+section{margin-bottom:28px}
+h2{font-size:42px;letter-spacing:.04em;display:flex;align-items:center;gap:14px;margin-bottom:14px;line-height:1}
+h2 .n{background:var(--noir);color:var(--jaune);font-size:26px;padding:7px 11px 5px;letter-spacing:.06em}
+h2::after{content:"";flex:1;height:4px;background:var(--noir)}
+p,li{font-size:28px;line-height:1.25}
+.hl{background:linear-gradient(transparent 56%,var(--jaune) 56%,var(--jaune) 92%,transparent 92%);padding:0 3px;font-weight:700}
+.lead{font-size:35px;line-height:1.16;font-weight:500}
+.lead b{font-weight:700}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:30px}
+.entry{margin-bottom:14px}
+.entry:last-child{margin-bottom:0}
+.entry h3{font-size:32px;font-weight:700;line-height:1.1;margin-bottom:4px}
+.tag{display:inline-block;font-size:21px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;background:var(--noir);color:var(--creme);padding:5px 11px 4px;vertical-align:middle;margin-left:6px;position:relative;top:-3px}
+.tag.y{background:var(--jaune);color:var(--noir)}
+
+/* jauges */
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:8px 40px}
+.sk .top{display:flex;justify-content:space-between;align-items:baseline;font-weight:700;font-size:31px}
+.sk .top b{font-family:'Anton';font-weight:400;font-size:34px;color:var(--rouge-txt);letter-spacing:.02em}
+.bar{height:22px;border:4px solid var(--noir);background:var(--creme2);margin:3px 0 4px;position:relative}
+.bar i{display:block;height:100%;background:var(--rouge)}
+.bar i.j{background:repeating-linear-gradient(-45deg,var(--jaune) 0 10px,var(--noir) 10px 20px)}
+.bar i.n{background:var(--noir)}
+.bar::after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 calc(10% - 3px),rgba(244,236,220,.9) calc(10% - 3px) 10%);pointer-events:none}
+.sk .cap{font-size:24px;color:var(--rouge-txt);line-height:1.1}
+
+/* langues / défauts */
+.card{border:4px solid var(--noir);padding:18px 22px;background:#fff8ea}
+.card h2{font-size:36px;margin-bottom:10px}
+.card h2::after{display:none}
+.card li{list-style:none;margin-bottom:8px;font-size:26px;line-height:1.2}
+.card li:last-child{margin-bottom:0}
+.card li b{font-weight:700}
+.card.dark{background:var(--noir);color:var(--creme);box-shadow:none}
+.card.dark h2{color:var(--jaune)}
+.card.dark li b{color:var(--jaune)}
+.card.red{box-shadow:10px 10px 0 var(--rouge)}
+
+/* références */
+.refs{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;padding:6px 6px 0}
+.ref{background:#fff8ea;border:4px solid var(--noir);padding:20px 18px 14px;box-shadow:7px 7px 0 var(--noir);position:relative}
+.ref:nth-child(1){transform:rotate(-1.8deg)}
+.ref:nth-child(2){transform:rotate(1.3deg) translateY(6px)}
+.ref:nth-child(3){transform:rotate(-1deg)}
+.ref q{display:block;quotes:"«\00a0" "\00a0»";font-size:26px;font-weight:700;line-height:1.15;margin-bottom:10px}
+.ref span{font-size:23px;color:var(--rouge-txt)}
+.ref::before{content:"★★★★★";position:absolute;top:-22px;left:14px;background:var(--jaune);border:3px solid var(--noir);font-size:20px;letter-spacing:.05em;padding:2px 9px;line-height:1.1}
+
+/* suite du recrutement */
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;position:relative}
+.step{border-top:7px solid var(--noir);padding-top:10px}
+.step .num{font-size:60px;line-height:.9;color:var(--rouge)}
+.step h3{font-size:29px;font-weight:700;line-height:1.08;margin:4px 0 4px}
+.step p{font-size:24px;line-height:1.2}
+
+/* décision */
+.decision{background:var(--noir);color:var(--creme);margin:0 -56px;padding:34px 56px 34px;position:relative}
+.decision h2{color:var(--creme);font-size:68px;margin-bottom:4px;width:60%}
+.decision h2::after{background:var(--jaune);height:6px}
+.decision .sub{font-size:26px;color:var(--creme2);margin-bottom:18px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:16px 24px}
+.opt{display:flex;align-items:center;gap:20px;border:4px solid var(--creme);padding:14px 20px;cursor:pointer;font-size:29px;font-weight:700;line-height:1.12;position:relative}
+.opt:hover{background:#1c1c20}
+.opt input{appearance:none;-webkit-appearance:none;flex:none;width:54px;height:54px;border:6px solid var(--jaune);background:transparent;position:relative;cursor:pointer}
+.opt input:checked::after{content:"✕";position:absolute;inset:-12px 0 0 0;text-align:center;font-family:'Permanent Marker';font-size:74px;color:var(--rouge);line-height:1.05}
+.opt.top{background:var(--jaune);color:var(--noir);border-color:var(--jaune)}
+.opt.top input{border-color:var(--noir)}
+.opt small{display:block;font-weight:500;font-size:22px;opacity:.8;margin-top:4px}
+.stamp{position:absolute;right:50px;top:36px;transform:rotate(7deg);border:6px solid var(--rouge);color:var(--rouge);font-size:34px;padding:8px 18px 4px;letter-spacing:.06em;line-height:1;opacity:.95;text-align:center}
+.stamp small{display:block;font-family:'Space Grotesk';font-size:16px;font-weight:700;letter-spacing:.16em;margin-top:5px}
+
+/* étiquette */
+.label{background:var(--creme);color:var(--noir);display:flex;justify-content:space-between;gap:20px;padding:18px 56px 22px;font-size:20px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.3}
+.label span:nth-child(2){text-align:center}
+.label span:last-child{text-align:right}
+
+@media print{ html{background:none} .page{margin:0} }
+</style>
+</head>
+<body>
+<div class="page" id="cv">
+
+<header>
+  <div class="eyebrow"><span>Curriculum Vitae</span><i></i><span>Édition limitée</span></div>
+  <h1 class="anton">Zayne</h1>
+  <div class="poste">
+    <small>Candidature spontanée</small>
+    <p>Poste visé : <b>tête d'affiche de ton prochain week-end.</b></p>
+  </div>
+  <div class="photo"><div class="tape"></div><img src="PHOTO_SRC" alt="Zayne"></div>
+  <div class="sticker anton">20 ans<small>N° 001 / 001</small></div>
+</header>
+
+<div class="ticker anton" aria-hidden="true"><span>Fit check validé</span><em>✦</em><span>Sarcasme dosé</span><em>✦</em><span>Zéro «&nbsp;on verra&nbsp;»</span><em>✦</em><span>Pièce unique</span></div>
+
+<main>
+
+<section id="objectif">
+  <h2 class="anton"><span class="n">01</span>Objectif</h2>
+  <p class="lead">Te faire rire <span class="hl">avant la fin du premier verre</span>. Te faire hésiter à partir avant la fin du deuxième. Le reste, j'improvise : c'est le seul cours que je ne révise pas.</p>
+</section>
+
+<section id="parcours" class="grid2" style="grid-template-columns:.92fr 1.08fr">
+  <div>
+    <h2 class="anton"><span class="n">02</span>Formation</h2>
+    <div class="entry">
+      <h3>Licence MIASHS <span class="tag y">L2 · Pau</span></h3>
+      <p>Probabilité que ce CV te fasse sourire : <b>95&nbsp;%</b>. Probabilité que tu l'admettes : en cours d'estimation.</p>
+    </div>
+  </div>
+  <div>
+    <h2 class="anton"><span class="n">03</span>Expérience</h2>
+    <div class="entry">
+      <h3>Salarié <span class="tag">week-ends</span></h3>
+      <p>Sourire client, zéro retard. Ton créneau VIP : le <b>jeudi soir</b>.</p>
+    </div>
+    <div class="entry">
+      <h3>Streetwear <span class="tag y">depuis toujours</span></h3>
+      <p>Expert en fits et en regards désapprobateurs.</p>
+    </div>
+  </div>
+</section>
+
+<section id="competences">
+  <h2 class="anton"><span class="n">04</span>Compétences</h2>
+  <div class="skills">
+    <div class="sk"><div class="top"><span>Sarcasme</span><b>97&nbsp;%</b></div><div class="bar"><i style="width:97%"></i></div><div class="cap mk">dosé, jamais gratuit</div></div>
+    <div class="sk"><div class="top"><span>Style</span><b>94&nbsp;%</b></div><div class="bar"><i style="width:94%"></i></div><div class="cap mk">le fit arrive avant moi</div></div>
+    <div class="sk"><div class="top"><span>Confiance en soi</span><b>99&nbsp;%</b></div><div class="bar"><i class="j" style="width:99%"></i></div><div class="cap mk">justifiée, hélas</div></div>
+    <div class="sk"><div class="top"><span>Repartie</span><b>91&nbsp;%</b></div><div class="bar"><i style="width:91%"></i></div><div class="cap mk">je réponds avant la fin de ta phrase</div></div>
+    <div class="sk"><div class="top"><span>Cuisine</span><b>8&nbsp;%</b></div><div class="bar"><i class="n" style="width:8%"></i></div><div class="cap mk">je sais commander, c'est déjà ça</div></div>
+    <div class="sk"><div class="top"><span>Patience</span><b>12&nbsp;%</b></div><div class="bar"><i class="n" style="width:12%"></i></div><div class="cap mk">surtout face aux «&nbsp;on&nbsp;verra&nbsp;»</div></div>
+  </div>
+</section>
+
+<section id="langues-defauts" class="grid2" style="grid-template-columns:1.12fr .88fr">
+  <div class="card red">
+    <h2 class="anton">Langues</h2>
+    <ul>
+      <li><b>Français :</b> natif, sarcasme inclus.</li>
+      <li><b>Anglais :</b> courant, accent en rodage.</li>
+      <li><b>Streetwear :</b> bilingue.</li>
+    </ul>
+  </div>
+  <div class="card dark">
+    <h2 class="anton">Défauts</h2>
+    <ul>
+      <li><b>Cuisine :</b> danger public.</li>
+      <li><b>Taquin</b> à haute dose.</li>
+      <li><b>Allergie</b> aux «&nbsp;on&nbsp;verra&nbsp;».</li>
+    </ul>
+  </div>
+</section>
+
+<section id="references" style="margin-top:40px">
+  <h2 class="anton"><span class="n">05</span>Références</h2>
+  <div class="refs" style="margin-top:30px">
+    <div class="ref"><q>Il a du style. Il le sait, c'est le problème.</q><span>— Mon miroir</span></div>
+    <div class="ref"><q>Je n'ai pas servi depuis 2024.</q><span>— Mon four</span></div>
+    <div class="ref"><q>Il est gentil, malgré les apparences.</q><span>— Maman</span></div>
+  </div>
+</section>
+
+<section id="suite" style="margin-top:40px;margin-bottom:34px">
+  <h2 class="anton"><span class="n">06</span>Suite du recrutement</h2>
+  <div class="steps">
+    <div class="step"><div class="num anton">01</div><h3>Tu réponds</h3><p>Un mot suffit.</p></div>
+    <div class="step"><div class="num anton">02</div><h3>Premier verre, à Pau</h3><p>Je choisis le bar.</p></div>
+    <div class="step"><div class="num anton">03</div><h3>Période d'essai</h3><p>Un dîner. Au resto.</p></div>
+  </div>
+</section>
+
+<div class="decision" id="decision">
+  <div class="stamp anton">Dossier prioritaire<small>Réponse attendue</small></div>
+  <h2 class="anton">Ta décision</h2>
+  <p class="sub">Une seule case. Sois honnête, je gère très bien.</p>
+  <div class="opts">
+    <label class="opt top"><input type="checkbox"><span>Oui.<small>La réponse qui fait plaisir.</small></span></label>
+    <label class="opt"><input type="checkbox"><span>Oui, avec enthousiasme.<small>Mention très bien.</small></span></label>
+    <label class="opt"><input type="checkbox"><span>Je réfléchis (24 h max).<small>Pas 3 semaines.</small></span></label>
+    <label class="opt"><input type="checkbox"><span>Contre-proposition.<small>Audacieux. Je lis.</small></span></label>
+  </div>
+</div>
+
+</main>
+
+<div class="label"><span>Composition : 100&nbsp;% Zayne</span><span>Entretien : ne pas ignorer</span><span>Fabriqué à Pau</span></div>
+
+</div>
+</body>
+</html>
